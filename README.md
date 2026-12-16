@@ -2,6 +2,8 @@
 
 SQL project analysing Amazon Brazil's e-commerce database to answer 14 business questions for operations, finance, CRM, CX, merchandising, and logistics teams.
 
+**Quick review:** [SQL queries](sql/analysis_queries.sql) · [Report (PDF)](reports/Amazon-Brazil-SQL-Analysis.pdf) · [Business questions](docs/business-questions.md)
+
 ## Business questions (14)
 
 | # | Question | Business use |
@@ -29,12 +31,6 @@ SQL project analysing Amazon Brazil's e-commerce database to answer 14 business 
 - Median calculation
 - Anti-joins (dormant sellers, never-ordered products, non-reviewers)
 - Date extraction for trend analysis
-
-## Files
-
-- SQL: [`sql/analysis_queries.sql`](sql/analysis_queries.sql)
-- Report (queries + outputs): [`reports/Amazon-Brazil-SQL-Analysis.pdf`](reports/Amazon-Brazil-SQL-Analysis.pdf)
-- Full question context: [`docs/business-questions.md`](docs/business-questions.md)
 
 ## How to use
 

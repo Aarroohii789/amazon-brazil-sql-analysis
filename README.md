@@ -52,7 +52,7 @@ Full question context: [`docs/business-questions.md`](docs/business-questions.md
 ├── reports/
 │   └── Amazon-Brazil-SQL-Analysis.pdf    # Submitted project (queries + outputs)
 ├── sql/
-│   └── analysis_queries.sql              # SQL solutions (add/replace with your final queries)
+│   └── analysis_queries.sql              # SQL solutions for the 14 business questions
 ├── docs/
 │   └── business-questions.md             # Full business context for each question
 ├── README.md
